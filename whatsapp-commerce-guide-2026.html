@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WhatsApp Commerce in 2026: Selling Through Conversation, Organised Properly | Muhammad Tahir Faiz</title>
+<meta name="description" content="Pakistani customers buy through conversation. How to organise WhatsApp selling with a website, catalogues, quick replies and AI help — so growth does not turn into missed messages and lost orders." />
+<meta property="og:title" content="WhatsApp Commerce in 2026: Selling Through Conversation, Organised Properly | Muhammad Tahir Faiz" />
+<meta property="og:description" content="Pakistani customers buy through conversation. How to organise WhatsApp selling with a website, catalogues, quick replies and AI help — so growth does not turn into missed messages and lost orders." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://muhammadtahirfaiz.online/whatsapp-commerce-guide-2026.html" />
+<link rel="canonical" href="https://muhammadtahirfaiz.online/whatsapp-commerce-guide-2026.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C5CFF'/%3E%3Cstop offset='1' stop-color='%2322D3EE'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<script>
+  // Apply the saved theme before first paint (no flash).
+  try { var t = localStorage.getItem('mtf-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<style>
+  :root{
+    --bg:#070A12; --bg-2:#0A0E1A; --surface:#0E1424; --surface-2:#111A30;
+    --border:rgba(148,163,184,.14); --border-strong:rgba(148,163,184,.28);
+    --text:#E9EEF8; --muted:#9AA7BE; --muted-2:#6E7B94;
+    --accent:#7C5CFF; --accent-2:#22D3EE;
+    --grad:linear-gradient(120deg,#7C5CFF 0%,#22D3EE 100%);
+    --nav-bg:rgba(7,10,18,.78);
+    --glow-1:rgba(124,92,255,.20); --glow-2:rgba(34,211,238,.13);
+    --shadow:0 24px 60px -24px rgba(0,0,0,.65);
+    --code-bg:#0A0F1E;
+  }
+  html[data-theme="light"]{
+    --bg:#F5F6FA; --bg-2:#EEF0F7; --surface:#FFFFFF; --surface-2:#F3F5FB;
+    --border:rgba(15,23,42,.10); --border-strong:rgba(15,23,42,.20);
+    --text:#0D1526; --muted:#4C5A72; --muted-2:#7C879C;
+    --nav-bg:rgba(245,246,250,.82);
+    --glow-1:rgba(124,92,255,.14); --glow-2:rgba(34,211,238,.12);
+    --shadow:0 24px 50px -28px rgba(30,41,82,.28);
+    --code-bg:#0C1222;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,sans-serif;line-height:1.65;overflow-x:hidden;transition:background .35s ease,color .35s ease}
+  ::selection{background:var(--accent);color:#fff}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1160px,92%);margin:0 auto}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .mono{font-family:'JetBrains Mono',monospace}
+
+  /* ---------- reveal on scroll ---------- */
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .rv{opacity:1;transform:none;transition:none}
+    *{animation:none!important;transition:none!important}
+  }
+
+  /* ---------- nav ---------- */
+  .nav{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--nav-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+  .nav-in{display:flex;align-items:center;gap:28px;height:68px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Sora',sans-serif;font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+  .brand .mark{width:38px;height:38px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1rem;box-shadow:0 8px 22px -8px var(--accent)}
+  .brand small{display:block;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:.62rem;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+  .nav-links{display:flex;gap:6px;margin-left:auto}
+  .nav-links a{padding:8px 13px;border-radius:9px;font-weight:600;font-size:.92rem;color:var(--muted);transition:color .2s,background .2s}
+  .nav-links a:hover,.nav-links a.active{color:var(--text);background:var(--surface-2)}
+  .icon-btn{width:40px;height:40px;border-radius:11px;border:1px solid var(--border);background:var(--surface);color:var(--text);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,transform .2s;flex:none}
+  .icon-btn:hover{border-color:var(--border-strong);transform:translateY(-1px)}
+  .icon-btn svg{width:18px;height:18px}
+  .nav-cta{margin-left:4px;padding:10px 18px;border-radius:11px;background:var(--grad);color:#fff;font-weight:700;font-size:.9rem;box-shadow:0 10px 26px -10px var(--accent);transition:transform .2s,box-shadow .2s}
+  .nav-cta:hover{transform:translateY(-1px)}
+  .burger{display:none;margin-left:auto}
+  .mobile-menu{display:none;border-top:1px solid var(--border);padding:10px 0 16px}
+  .mobile-menu a{display:block;padding:11px 4%;font-weight:600;color:var(--muted)}
+  .mobile-menu a:hover{color:var(--text)}
+  .nav.open .mobile-menu{display:block}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:168px 0 96px;overflow:hidden;background:radial-gradient(1100px 520px at 85% -10%,var(--glow-1),transparent 60%),radial-gradient(900px 480px at -10% 30%,var(--glow-2),transparent 55%),var(--bg)}
+  .hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse 90% 65% at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 90% 65% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+  .orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;will-change:transform}
+  .orb-1{width:420px;height:420px;background:var(--glow-1);top:-120px;right:-60px}
+  .orb-2{width:340px;height:340px;background:var(--glow-2);bottom:-140px;left:-80px}
+  .hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid var(--border-strong);border-radius:999px;background:var(--surface);font-family:'JetBrains Mono',monospace;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .pill .dot{width:8px;height:8px;border-radius:50%;background:#34D399;box-shadow:0 0 0 0 rgba(52,211,153,.5);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.45)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+  .hero h1{font-family:'Sora',sans-serif;font-size:clamp(2.7rem,6vw,4.4rem);line-height:1.04;font-weight:800;letter-spacing:-.02em;margin:22px 0 6px}
+  .hero .role{font-family:'Sora',sans-serif;font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:600;color:var(--muted)}
+  .hero .role b{color:var(--text);font-weight:700}
+  .hero .lede{margin-top:18px;font-size:1.06rem;color:var(--muted);max-width:34rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:13px;font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+  .btn-pri{background:var(--grad);color:#fff;box-shadow:0 14px 32px -12px var(--accent)}
+  .btn-pri:hover{transform:translateY(-2px)}
+  .btn-sec{border:1px solid var(--border-strong);background:var(--surface);color:var(--text)}
+  .btn-sec:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px}
+  .fact{border:1px solid var(--border);background:var(--surface);border-radius:15px;padding:15px 16px}
+  .fact .k{font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted-2)}
+  .fact .v{font-family:'Sora',sans-serif;font-weight:700;font-size:.98rem;margin-top:4px}
+  .code-card{background:var(--code-bg);border:1px solid rgba(148,163,184,.18);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;will-change:transform;color:#DCE6F5}
+  .code-head{display:flex;align-items:center;gap:8px;padding:13px 16px;border-bottom:1px solid rgba(148,163,184,.14)}
+  .code-head i{width:11px;height:11px;border-radius:50%;display:block}
+  .code-head .f{margin-left:8px;font-family:'JetBrains Mono',monospace;font-size:.76rem;color:#8FA3C4}
+  .code-body{padding:20px 22px;font-family:'JetBrains Mono',monospace;font-size:.84rem;line-height:1.75;overflow-x:auto}
+  .tk-k{color:#C792EA}.tk-s{color:#9EE6A8}.tk-p{color:#8FA3C4}.tk-f{color:#7DD3FC}.tk-c{color:#5B6B8C}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .chip{border:1px solid rgba(148,163,184,.2);background:rgba(14,20,36,.72);border-radius:12px;padding:9px 14px;font-size:.82rem;color:#C6D2E8}
+  .chip b{color:#fff;font-family:'Sora',sans-serif}
+  html[data-theme="light"] .chip{background:#fff;color:var(--muted);border-color:var(--border)}
+  html[data-theme="light"] .chip b{color:var(--text)}
+
+  /* ---------- sections ---------- */
+  section{padding:104px 0;position:relative}
+  section.alt{background:var(--bg-2)}
+  .sec-head{max-width:640px;margin-bottom:52px}
+  .kicker{font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);display:flex;align-items:center;gap:12px}
+  .kicker::after{content:"";height:1px;width:56px;background:var(--grad)}
+  .sec-head h2{font-family:'Sora',sans-serif;font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;letter-spacing:-.015em;margin-top:12px}
+  .sec-head p{color:var(--muted);margin-top:10px;font-size:1.02rem}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:start}
+  .about-txt p{color:var(--muted);font-size:1.04rem;margin-bottom:16px}
+  .about-txt p b{color:var(--text)}
+  .work-card{border:1px solid var(--border);background:var(--surface);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+  .work-card h3{font-family:'Sora',sans-serif;font-size:1.05rem;margin-bottom:18px}
+  .work-item{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--border)}
+  .work-item:first-of-type{border-top:none;padding-top:2px}
+  .work-item .n{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--accent-2);border:1px solid var(--border-strong);border-radius:8px;width:30px;height:30px;display:grid;place-items:center;flex:none}
+  .work-item p{color:var(--muted);font-size:.94rem}
+  .work-item p b{color:var(--text);font-family:'Sora',sans-serif;font-weight:600}
+
+  /* skills */
+  .skill-group{margin-bottom:44px}
+  .skill-group:last-child{margin-bottom:0}
+  .group-head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
+  .group-head .gnum{font-family:'JetBrains Mono',monospace;font-size:.76rem;color:var(--accent-2)}
+  .group-head h3{font-family:'Sora',sans-serif;font-size:1.25rem;font-weight:700}
+  .group-head p{color:var(--muted-2);font-size:.9rem}
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .skill{border:1px solid var(--border);background:var(--surface);border-radius:16px;padding:20px;transition:transform .25s,border-color .25s}
+  .skill:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .skill .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .skill h4{font-family:'Sora',sans-serif;font-size:1rem;font-weight:700}
+  .skill .idx{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--muted-2)}
+  .skill p{color:var(--muted);font-size:.9rem;line-height:1.6}
+
+  /* experience timeline */
+  .timeline{position:relative;margin-left:8px;padding-left:34px}
+  .timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--accent),var(--accent-2));opacity:.5;border-radius:2px}
+  .job{position:relative;padding:0 0 40px}
+  .job:last-child{padding-bottom:0}
+  .job::before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+  section.alt .job::before{background:var(--bg-2)}
+  .job-card{border:1px solid var(--border);background:var(--surface);border-radius:18px;padding:26px 28px;box-shadow:var(--shadow)}
+  .job-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
+  .job h3{font-family:'Sora',sans-serif;font-size:1.22rem;font-weight:700}
+  .job .org{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:'Sora',sans-serif;font-weight:700;font-size:1.05rem}
+  .job .when{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:.76rem;color:var(--muted);border:1px solid var(--border);padding:5px 11px;border-radius:999px;background:var(--surface-2)}
+  .job ul{list-style:none;margin-top:14px}
+  .job li{color:var(--muted);padding:5px 0 5px 22px;position:relative;font-size:.97rem}
+  .job li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;border-radius:2px;background:var(--grad)}
+
+  /* projects */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+  .fbtn{padding:9px 18px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);color:var(--muted);font-weight:700;font-size:.88rem;cursor:pointer;font-family:'Manrope',sans-serif;transition:all .2s}
+  .fbtn:hover{color:var(--text);border-color:var(--accent)}
+  .fbtn.active{background:var(--grad);color:#fff;border-color:transparent}
+  .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .proj{border:1px solid var(--border);background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,border-color .3s;display:flex;flex-direction:column}
+  .proj:hover{transform:translateY(-6px);border-color:var(--border-strong)}
+  .proj.hidden{display:none}
+  .proj-shot{position:relative;overflow:hidden;aspect-ratio:1024/634;background:var(--surface-2)}
+  .proj-shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+  .proj:hover .proj-shot img{transform:scale(1.045)}
+  .proj-body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .proj-cat{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--accent-2)}
+  .proj h3{font-family:'Sora',sans-serif;font-size:1.4rem;font-weight:800}
+  .proj p{color:var(--muted);font-size:.97rem;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{font-size:.76rem;font-weight:600;color:var(--muted);border:1px solid var(--border);background:var(--surface-2);padding:5px 11px;border-radius:999px}
+  .proj-link{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.93rem;margin-top:4px}
+  .proj-link .arr{transition:transform .2s}
+  .proj-link:hover .arr{transform:translateX(4px)}
+  .proj-link:hover{color:var(--accent-2)}
+  .no-match{display:none;border:1px dashed var(--border-strong);border-radius:16px;padding:30px;text-align:center;color:var(--muted)}
+  .no-match.show{display:block}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{border:1px solid var(--border);background:var(--surface);border-radius:20px;padding:30px 28px;box-shadow:var(--shadow);transition:transform .25s,border-color .25s}
+  .svc:hover{transform:translateY(-5px);border-color:var(--accent)}
+  .svc .ic{width:52px;height:52px;border-radius:15px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px}
+  .svc .ic svg{width:25px;height:25px;stroke:#fff}
+  .svc h3{font-family:'Sora',sans-serif;font-size:1.15rem;font-weight:700;margin-bottom:9px}
+  .svc p{color:var(--muted);font-size:.94rem}
+  .svc .tools{margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.06em;color:var(--accent-2)}
+
+  /* learning */
+  .learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .learn{border:1px solid var(--border);background:var(--surface);border-radius:20px;padding:28px}
+  .learn .code{font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--accent-2)}
+  .learn h3{font-family:'Sora',sans-serif;font-size:1.08rem;margin:12px 0 8px}
+  .learn p{color:var(--muted);font-size:.93rem}
+
+  /* contact */
+  .contact-hero{text-align:center;max-width:640px;margin:0 auto 46px}
+  .contact-hero h2{font-family:'Sora',sans-serif;font-size:clamp(1.9rem,4.4vw,2.7rem);font-weight:800;letter-spacing:-.015em}
+  .contact-hero p{color:var(--muted);margin-top:12px;font-size:1.03rem}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto}
+  .ccard{border:1px solid var(--border);background:var(--surface);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:5px;transition:transform .25s,border-color .25s}
+  a.ccard:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .ccard .k{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+  .ccard .v{font-family:'Sora',sans-serif;font-weight:700;font-size:1.02rem;word-break:break-word}
+  .ccard .s{color:var(--muted);font-size:.86rem}
+  .copy-row{display:flex;justify-content:center;margin-top:26px}
+  .copy-btn{display:inline-flex;gap:9px;align-items:center;padding:11px 20px;border-radius:12px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);font-weight:700;font-size:.9rem;cursor:pointer;font-family:'Manrope',sans-serif;transition:border-color .2s,transform .2s}
+  .copy-btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+
+  /* footer */
+  footer{border-top:1px solid var(--border);padding:44px 0 38px;background:var(--bg-2)}
+  .foot-in{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+  .foot-brand{font-family:'Sora',sans-serif;font-weight:700}
+  .foot-brand span{color:var(--muted);font-weight:500;font-size:.9rem}
+  .foot-links{display:flex;flex-wrap:wrap;gap:18px}
+  .foot-links a{color:var(--muted);font-size:.9rem;font-weight:600}
+  .foot-links a:hover{color:var(--text)}
+  .foot-meta{width:100%;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted-2);font-size:.84rem;border-top:1px solid var(--border);padding-top:20px}
+  .to-top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:14px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;z-index:50;box-shadow:var(--shadow)}
+  .to-top.show{opacity:1;pointer-events:auto;transform:none}
+  .to-top svg{width:19px;height:19px}
+
+  @media (max-width:1020px){
+    .hero-in{grid-template-columns:1fr;gap:44px}
+    .svc-grid,.learn-grid{grid-template-columns:1fr 1fr}
+    .contact-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:820px){
+    .nav-links,.nav-cta{display:none}
+    .burger{display:grid;margin-left:0}
+    .nav-in{gap:12px}
+    .theme-btn{margin-left:auto}
+    section{padding:76px 0}
+    .hero{padding:132px 0 72px}
+    .about-grid{grid-template-columns:1fr;gap:36px}
+    .proj-grid{grid-template-columns:1fr}
+    .hero-facts{grid-template-columns:1fr 1fr 1fr;gap:10px}
+    .fact{padding:12px}
+    .fact .v{font-size:.85rem}
+    .job .when{margin-left:0}
+  }
+  @media (max-width:560px){
+    .svc-grid,.learn-grid,.contact-grid{grid-template-columns:1fr}
+    .hero-facts{grid-template-columns:1fr}
+    .code-body{font-size:.76rem;padding:16px}
+  }
+
+  /* ---------- subpages ---------- */
+  .page-hero{position:relative;padding:158px 0 70px;overflow:hidden;background:radial-gradient(1000px 480px at 85% -10%,var(--glow-1),transparent 60%),radial-gradient(850px 440px at -10% 30%,var(--glow-2),transparent 55%),var(--bg)}
+  .page-hero h1{font-family:'Sora',sans-serif;font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:18px 0 14px}
+  .page-hero .lede{color:var(--muted);font-size:1.06rem;max-width:46rem}
+  section.tight{padding:72px 0}
+  .cta-band{border:1px solid var(--border);background:var(--surface);border-radius:22px;padding:34px 36px;box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+  .cta-band h2{font-family:'Sora',sans-serif;font-size:1.5rem;font-weight:800;letter-spacing:-.01em}
+  .cta-band p{color:var(--muted);margin-top:6px;max-width:34rem}
+  .xlinks{display:flex;flex-wrap:wrap;gap:10px}
+  .xlinks a{padding:9px 16px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);font-weight:700;font-size:.88rem;color:var(--muted);transition:all .2s}
+  .xlinks a:hover{color:var(--text);border-color:var(--accent)}
+  .post-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .post-card{border:1px solid var(--border);background:var(--surface);border-radius:20px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+  .post-card h3{font-family:'Sora',sans-serif;font-size:1.18rem;font-weight:700;line-height:1.35}
+  .post-card p{color:var(--muted);font-size:.95rem;flex:1}
+  .soon{align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:var(--accent-2);border:1px solid var(--border-strong);border-radius:999px;padding:5px 11px;background:var(--surface-2)}
+  @media (max-width:820px){.post-grid{grid-template-columns:1fr}.page-hero{padding:128px 0 56px}}
+
+  /* ---------- article pages ---------- */
+  .article-body{max-width:780px}
+  .article-body p{color:var(--muted);font-size:1.04rem;margin-bottom:18px}
+  .article-body p b,.article-body li b{color:var(--text)}
+  .article-body h2{font-family:'Sora',sans-serif;font-size:1.5rem;font-weight:800;letter-spacing:-.01em;margin:40px 0 14px;color:var(--text)}
+  .article-body h2:first-child{margin-top:0}
+  .article-body ul,.article-body ol{margin:0 0 20px 24px;color:var(--muted);font-size:1.02rem}
+  .article-body li{margin-bottom:9px}
+  .article-body a{color:var(--accent-2);font-weight:700}
+  .article-body a:hover{text-decoration:underline}
+  .article-body .note{border:1px solid var(--border);background:var(--surface);border-radius:16px;padding:20px 22px;margin:26px 0}
+  .article-body .note p{margin-bottom:0}
+  .article-body table{width:100%;border-collapse:collapse;margin:6px 0 26px;font-size:.97rem}
+  .article-body th,.article-body td{border:1px solid var(--border);padding:11px 14px;text-align:left;color:var(--muted);vertical-align:top}
+  .article-body th{color:var(--text);font-family:'Sora',sans-serif;background:var(--surface)}
+  .backlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.92rem;color:var(--muted);margin-bottom:26px}
+  .backlink:hover{color:var(--accent-2)}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="nav" id="topnav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Muhammad Tahir Faiz — home">
+      <span class="mark">M</span>
+      <span>Muhammad Tahir Faiz<small>Web Developer</small></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="wordpress-developer.html">WordPress</a>
+      <a href="shopify-developer.html">Shopify</a>
+      <a href="react-developer.html">React</a>
+      <a href="about.html">About</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="icon-btn theme-btn" id="themeBtn" aria-label="Toggle dark / light theme">
+      <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="nav-cta" href="contact.html">Hire me</a>
+    <button class="icon-btn burger" id="burgerBtn" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="wordpress-developer.html">WordPress</a>
+    <a href="shopify-developer.html">Shopify</a>
+    <a href="react-developer.html">React</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- ================= PAGE HERO ================= -->
+<header class="page-hero">
+  <div class="hero-grid-bg"></div>
+  <div class="wrap" style="position:relative">
+    <span class="pill"><span class="dot"></span> Blog</span>
+    <h1>WhatsApp Commerce in 2026: Selling Through Conversation, Organised Properly</h1>
+    <p class="lede">Your customers already buy through chat. Here is how to organise WhatsApp selling properly — website, catalogue, quick replies and AI — before growth turns into chaos.</p>
+  </div>
+</header>
+
+<!-- ================= ARTICLE ================= -->
+<section class="tight">
+  <div class="wrap">
+    <a class="backlink" href="blog.html">&larr; All articles</a>
+    <div class="article-body rv">
+
+<p>In Pakistan, business runs on conversation. A customer rarely buys silently from a page — they ask a question, confirm the price, negotiate a little, and then order. That is why WhatsApp has quietly become the real marketplace of Pakistani small business, and why “selling through conversation” — on WhatsApp, on Instagram and Facebook chat, and now through AI assistants — is one of the strongest commerce trends of 2026.</p>
+<p>This guide is for the shop owner who already takes orders on WhatsApp, or wants to: how to organise conversational selling properly, so it grows beyond “one person answering messages all day”.</p>
+
+<h2>Why conversation sells in Pakistan</h2>
+<ul>
+<li><b>Trust is personal.</b> Many customers do not fully trust an anonymous checkout page, but they trust a chat with a real shop. A two-minute conversation answers what ten product photos cannot.</li>
+<li><b>Questions come before orders.</b> Size available? Delivery to my city? Cash on delivery? Until these are answered, there is no sale. Chat answers them in the customer’s own language and words.</li>
+<li><b>The phone is already in the hand.</b> Your customer is on WhatsApp all day. Meeting them there removes every barrier between “I saw it” and “I ordered it”.</li>
+</ul>
+<p>If you are starting from zero, my earlier guide walks through the basics step by step: <a href="sell-online-through-whatsapp.html">how to sell your shop’s products online through WhatsApp</a>. This article is about what comes next — organising and growing it.</p>
+
+<h2>The problems that appear when chat selling grows</h2>
+<p>WhatsApp selling works beautifully for the first ten orders a week. Then the cracks show: the same questions arrive fifty times a day. Orders get buried under chat scroll. A customer messages at midnight and, hearing nothing, buys elsewhere by morning. Two family members answer the same customer differently. None of this is a failure — it is simply a sign the shop has outgrown the “one phone, one person” stage, and needs a small system around the conversation.</p>
+
+<h2>The system: website + WhatsApp working together</h2>
+<ol>
+<li><b>Let the website do the showing.</b> Products, prices, photos and policies live on your website, where they are organised and always up to date. Instead of sending twenty photos in a chat, you send one link — and the customer browses properly. This is the core of <a href="why-small-shop-needs-website.html">why a shop needs its own website</a> even when it sells on WhatsApp.</li>
+<li><b>Put a WhatsApp button where decisions happen.</b> On every product page, one tap should open a chat about that exact product — ideally with the product name already written in the first message, so neither side wastes time.</li>
+<li><b>Use the catalogue and quick replies.</b> WhatsApp Business has a built-in catalogue and saved quick replies for the questions you answer daily — delivery charges, payment methods, timings. Setting these up once saves hours every week.</li>
+<li><b>Answer the midnight questions with an AI assistant.</b> The newest step in conversational commerce: an AI chatbot on your website answers routine questions instantly at any hour and hands serious buyers to your WhatsApp. I explain how it works and what it costs in <a href="ai-chatbot-for-your-shop.html">the AI chatbot guide</a>.</li>
+<li><b>Keep one simple order record.</b> Even a basic notebook or spreadsheet — customer, product, city, payment status — prevents the “did we dispatch this one?” confusion that costs shops money and reputation.</li>
+</ol>
+
+<h2>The same system works on Instagram and Facebook</h2>
+<p>Many shops take as many orders through Instagram and Facebook messages as through WhatsApp. The good news is that nothing about the system changes: the website still does the showing, the catalogue still saves you from sending photos one by one, and quick, clear answers still win the sale. The one extra discipline social media demands is speed of reply — a question under a post or in a DM is public proof of how your shop treats people, and other customers read it before deciding to message you themselves. Treat every chat, on every platform, as your shop counter: because to the customer watching, that is exactly what it is.</p>
+
+<h2>Mistakes that quietly lose chat customers</h2>
+<ul>
+<li><b>Replying “price inbox mein hai” to everything</b> — customers read this as “the price is a secret”, and most simply move to a shop that states it openly.</li>
+<li><b>Different prices from different people</b> — when two family members quote differently in the same chat history, trust breaks instantly. One price list, written down, used by everyone.</li>
+<li><b>Leaving “seen” without an answer</b> — a read receipt with no reply feels like being ignored at the counter. Even “checking for you, one minute” keeps the customer yours.</li>
+<li><b>No record of promised orders</b> — an order taken in chat but never written down will eventually be forgotten, and that customer will tell others.</li>
+</ul>
+
+<h2>Payments and delivery: close the loop</h2>
+<p>A conversation that ends in confusion about payment is a sale half-lost. Decide your options in advance and state them clearly everywhere: bank transfer, Easypaisa/JazzCash, or cash on delivery if you offer it. The same with delivery — which courier, how many days, what charge. Customers ask these two questions more than any others; a shop that answers them before being asked looks professional and sells faster. If you later grow into a full online store with cart and checkout, the same clarity carries over — see <a href="shopify-vs-wordpress.html">Shopify vs WordPress</a> for which path suits which shop.</p>
+<div class="note"><p><b>The principle to remember:</b> the conversation is your shop’s strength — do not replace it, organise it. Website for showing, WhatsApp for talking, a simple record for remembering. That combination is how small Pakistani shops are quietly outselling much bigger competitors in 2026.</p></div>
+<p>If your WhatsApp selling has reached the stage where messages are being missed, send me a message and describe how you currently take orders. I will suggest the smallest system that fixes your actual problem — sometimes that is just proper setup, sometimes a website, sometimes the AI assistant on top.</p>
+
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="cta-band rv">
+      <div>
+        <h2>Losing orders in a flood of messages?</h2>
+        <p>My fees are 25% less than other developers, and we finalise everything on WhatsApp — no office visits and no long forms. Send me a message and tell me about your shop.</p>
+      </div>
+      <a class="btn btn-pri" href="https://wa.me/923126182447" target="_blank" rel="noopener">Chat on WhatsApp <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-brand">Muhammad Tahir Faiz <span>— Web Developer · React · WordPress · Shopify</span></div>
+    <div class="foot-links">
+      <a href="wordpress-developer.html">WordPress</a>
+      <a href="shopify-developer.html">Shopify</a>
+      <a href="react-developer.html">React</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="foot-meta">
+      <span>+92 312 6182447</span>
+      <span>tahirfaiz311@gmail.com</span>
+      <span>© 2026 Muhammad Tahir Faiz</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script>
+(function () {
+  var root = document.documentElement;
+
+  /* ---------- theme toggle ---------- */
+  var themeBtn = document.getElementById('themeBtn');
+  var iconSun = document.getElementById('themeIconSun');
+  var iconMoon = document.getElementById('themeIconMoon');
+  function syncThemeIcon() {
+    var light = root.getAttribute('data-theme') === 'light';
+    if (iconSun) iconSun.style.display = light ? 'block' : 'none';
+    if (iconMoon) iconMoon.style.display = light ? 'none' : 'block';
+  }
+  syncThemeIcon();
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('mtf-theme', next); } catch (e) {}
+      syncThemeIcon();
+    });
+  }
+
+  /* ---------- mobile menu ---------- */
+  var nav = document.getElementById('topnav');
+  var burger = document.getElementById('burgerBtn');
+  if (burger) burger.addEventListener('click', function () { nav.classList.toggle('open'); });
+  document.querySelectorAll('#mobileMenu a').forEach(function (a) {
+    a.addEventListener('click', function () { nav.classList.remove('open'); });
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  var rvEls = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var rvObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); rvObs.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    rvEls.forEach(function (el) { rvObs.observe(el); });
+  } else {
+    rvEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- back to top ---------- */
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function () {
+      toTop.classList.toggle('show', window.scrollY > 600);
+    }, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  }
+
+  /* ---------- copy WhatsApp number ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyLabel = document.getElementById('copyLabel');
+  if (copyBtn && copyLabel) {
+    var number = '+92 312 6182447';
+    function copied() {
+      copyLabel.textContent = 'Copied';
+      setTimeout(function () { copyLabel.textContent = 'Copy WhatsApp number'; }, 1600);
+    }
+    copyBtn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(number).then(copied, function () { fallbackCopy(); });
+      } else { fallbackCopy(); }
+      function fallbackCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = number;
+        ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); copied(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
