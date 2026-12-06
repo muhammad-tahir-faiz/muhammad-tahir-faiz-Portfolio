@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.muhammadtahirfaiz.online" }],
+      "destination": "https://muhammadtahirfaiz.online/:path*",
+      "permanent": true
+    }
+  ]
+}
