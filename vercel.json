@@ -2,14 +2,34 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "www.muhammadtahirfaiz.online" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.muhammadtahirfaiz.online"
+        }
+      ],
       "destination": "https://muhammadtahirfaiz.online/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.muhammadtahirfaiz.online" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.muhammadtahirfaiz.online"
+        }
+      ],
       "destination": "https://muhammadtahirfaiz.online/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/wordpress-developer.html",
+      "destination": "/full-stack-developer.html",
+      "permanent": true
+    },
+    {
+      "source": "/shopify-developer.html",
+      "destination": "/ai-automation.html",
       "permanent": true
     }
   ]
